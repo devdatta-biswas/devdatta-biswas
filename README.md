@@ -5,8 +5,8 @@
 I build AI systems that are reliable, auditable and ready for real users: RAG, multi-agent workflows, document AI and AI observability. Three years at PwC India Advisory, mostly with banking and insurance clients.
 
 ### Currently building
-- **Credit Underwriting Copilot**: AI agents that draft auditable loan decisions, with a human approving each one
-- **Document Q&A Assistant**: answers questions from any company's documents, with citations and evaluation scores
+- **Job Application Copilot**: an MCP-based assistant that matches job posts to a CV, drafts tailored applications without inventing experience, and tracks every application
+- **Voice AI Receptionist**: a real-time voice assistant that answers questions and books appointments using tool calling
 
 ### Tools I use
 Python · LangChain/LangGraph · OpenAI · Claude · FAISS · Streamlit · Flask · Docker · Java/Spring Boot · SQL
